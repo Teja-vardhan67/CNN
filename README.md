@@ -1,5 +1,6 @@
-♻️ Garbage Classification Using CNN - Deep Learning Image Classifier
-Garbage Classification Using CNN is a deep learning-based image classification project designed to automatically identify and categorize waste images into three different classes: Organic, Recyclable, and Hazardous. The project uses a Convolutional Neural Network (CNN) built with TensorFlow and Keras to extract image features and classify waste efficiently.
+♻️ Garbage Classification Using CNN – Deep Learning Image Classifier
+Garbage Classification Using CNN is a deep learning-based image classification project designed to automatically identify and categorize waste images into three categories: Organic, Recyclable, and Hazardous. The project uses a Convolutional Neural Network (CNN) built with TensorFlow and Keras to extract image features and classify waste efficiently.
+
 
 
 
@@ -7,7 +8,7 @@ Garbage Classification Using CNN is a deep learning-based image classification p
 
 ✨ Key Features
 
-🗑️ Three-Class Waste Classification: Classifies waste images into Organic, Recyclable, and Hazardous categories.
+♻️ Three-Class Waste Classification: Classifies waste images into Organic, Recyclable, and Hazardous categories.
 🧠 CNN-Based Image Recognition: Uses Convolutional Neural Networks to automatically extract important visual features from images.
 🖼️ Image Preprocessing: Resizes input images to 224 × 224 pixels and prepares them for model training.
 📊 Model Evaluation: Evaluates classification performance using accuracy, confusion matrix, and classification report.
@@ -17,82 +18,87 @@ Garbage Classification Using CNN is a deep learning-based image classification p
 
 🛠️ Tech Stack
 
-Programming Language: Python
-Deep Learning Framework: TensorFlow, Keras
-Image Processing: NumPy, PIL / OpenCV (depending on implementation)
-Data Visualization: Matplotlib, Seaborn (depending on implementation)
-Model Architecture: Convolutional Neural Network (CNN)
-Evaluation: Scikit-learn
 
 
-📁 Project Structure
-Garbage-Classification-CNN/
-├── dataset/
-│   ├── organic/          # Organic waste images
-│   ├── recyclable/       # Recyclable waste images
-│   └── hazardous/       # Hazardous waste images
-├── app.py                # Application / prediction entry point
-├── requirements.txt      # Python dependencies
-├── balanced_waste_cnn_best.keras  # Trained CNN model
-└── README.md             # Project documentation
+Technology
+Purpose
 
 
-🚀 Quick Start / How to Run Locally
-1. Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd YOUR_REPOSITORY_NAME
-
-2. Create a virtual environment (Recommended)
-python -m venv venv
-
-Activate the environment:
-Windows:
-venv\Scripts\activate
-
-Linux / macOS:
-source venv/bin/activate
-
-3. Install dependencies
-pip install -r requirements.txt
-
-4. Run the project
-python app.py
 
 
-🧠 CNN Architecture / Workflow
-The model follows a typical CNN-based image classification pipeline:
+Python
+Core programming language
 
-Input Layer: Accepts images resized to 224 × 224 pixels.
-Convolutional Layers: Extract visual features such as edges, textures, and shapes.
-ReLU Activation: Introduces non-linearity to help the network learn complex patterns.
+
+TensorFlow
+Deep learning framework
+
+
+Keras
+CNN model development
+
+
+CNN
+Image classification architecture
+
+
+NumPy
+Numerical operations
+
+
+Matplotlib
+Visualization and evaluation
+
+
+
+
+🧠 Model Architecture
+The project uses a Convolutional Neural Network to learn visual patterns from waste images.
+Model workflow:
+
+Input Layer: Receives images resized to 224 × 224 pixels.
+Convolutional Layers: Extract visual features such as edges, shapes, and patterns.
+ReLU Activation: Introduces non-linearity into the network.
 Max Pooling: Reduces feature-map dimensions while retaining important information.
 Flatten Layer: Converts extracted feature maps into a one-dimensional vector.
-Dense Layers: Learn classification patterns from the extracted features.
+Dense Layers: Learn patterns required for classification.
 Output Layer: Predicts one of the three waste categories.
 
 
-📊 Dataset & Training
+📂 Dataset
+The model is trained using a dataset containing images from three waste categories:
 
-Dataset Size: Approximately 6,000+ images (based on the original dataset description).
-Image Dimensions: 224 × 224 pixels.
-Number of Classes: 3.
+Organic: Biodegradable waste.
+Recyclable: Materials that can be recycled.
+Hazardous: Waste that requires special handling.
 
-Organic
-Recyclable
-Hazardous
+The dataset contains approximately 6,000+ images, with around 2,000 images per category.
+
+⚙️ Training and Evaluation
+
+Image Size: 224 × 224 pixels
+Training Epochs: Up to 30
+Optimization: EarlyStopping
+Evaluation Metrics: Accuracy, Confusion Matrix, Classification Report
 
 
-Training Duration: Up to 30 epochs.
-Training Optimization: EarlyStopping callback to monitor model performance and reduce overfitting.
+🚀 Installation and Usage
+1. Clone the Repository
+git clone https://github.com/Teja-vardhan67/CNN.git
+cd CNN
 
+2. Install Dependencies
+pip install -r requirements.txt
 
-🤝 Contributing
-Contributions and suggestions for improving the classification model are welcome. Feel free to explore the project and share feedback.
+3. Run the Project
+python app.py
 
-👤 Author
+Note: Ensure the dataset, trained model, and required dependencies are available before running the project.
+
+👨‍💻 Author
 Teja Vardhan
 
-GitHub: @Teja-vardhan67
+GitHub: Teja-vardhan67
 
 
-Developed as a deep learning project to explore image classification and practical waste management applications using Convolutional Neural Networks.
+⭐ If you find this project useful, consider giving the repository a star!
